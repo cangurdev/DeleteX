@@ -1,0 +1,19 @@
+#ts-root, #ts-root * { box-sizing: border-box; }
+#ts-root { font: 14px/1.45 system-ui, sans-serif; color: #17202a; }
+#ts-panel { position: fixed; z-index: 2147483647; right: 20px; bottom: 20px; width: min(410px, calc(100vw - 24px)); max-height: min(760px, calc(100vh - 40px)); overflow: auto; padding: 18px; border: 1px solid #d7dfe5; border-radius: 16px; background: #fff; box-shadow: 0 12px 45px #0005; }
+#ts-panel[hidden] { display: none; }
+#ts-panel h2 { margin: 0 0 12px; font-size: 19px; }
+#ts-panel p { margin: 8px 0; }
+#ts-panel label { display: block; margin: 12px 0 4px; font-weight: 650; }
+#ts-panel input:not([type=file]), #ts-panel textarea, #ts-panel select { display: block; width: 100%; padding: 8px; border: 1px solid #aab6bf; border-radius: 7px; font: inherit; }
+#ts-panel textarea { min-height: 70px; resize: vertical; }
+#ts-panel input[type=file] { max-width: 100%; }
+#ts-panel button { margin: 8px 6px 0 0; padding: 8px 11px; border: 0; border-radius: 8px; background: #e5f3ff; color: #123; font: inherit; font-weight: 650; cursor: pointer; }
+#ts-panel button:disabled { opacity: .5; cursor: default; }
+#ts-panel #ts-delete { background: #bd1e32; color: white; }
+#ts-panel #ts-stop { background: #eee; }
+#ts-panel .ts-note { color: #52616d; font-size: 12px; }
+#ts-status { min-height: 22px; font-weight: 650; }
+#ts-list { margin: 8px 0 0; padding: 0; list-style: none; max-height: 230px; overflow: auto; }
+#ts-list li { border-top: 1px solid #e1e6e9; padding: 7px 0; overflow-wrap: anywhere; }
+#ts-list a { color: #176baf; }

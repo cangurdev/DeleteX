@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "DeleteX",
+  "version": "0.3.0",
+  "description": "Kendi X gönderi ve yanıtlarını kelime ve tarih aralığına göre önizleyip siler.",
+  "permissions": ["storage", "scripting"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "Tweet Silici panelini aç" },
+  "host_permissions": ["https://x.com/*", "https://twitter.com/*", "https://abs.twimg.com/*"],
+  "content_scripts": [{
+    "matches": ["https://x.com/*", "https://twitter.com/*"],
+    "js": ["content.js"],
+    "css": ["styles.css"],
+    "run_at": "document_idle"
+  }]
+}
